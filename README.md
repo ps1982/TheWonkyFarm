@@ -3,7 +3,7 @@
 A bright, welcoming and accessible-minded website for **The Wonky Farm CIC**, an animal rescue dedicated to helping, healing and providing boarding care for farm animals in need: **the perfectly imperfect**.
 
 **Company number:** 17616886  
-**Contact:** [thewonkyfarm@gmail.com](mailto:thewonkyfarm@gmail.com)
+**Contact:** [wonkyfarmlife@gmail.com](mailto:wonkyfarmlife@gmail.com)
 
 ## Project overview
 
