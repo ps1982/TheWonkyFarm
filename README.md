@@ -70,7 +70,7 @@ Keep text readable and navigation simple. Use real animal photographs, not gener
 
 ## Contact and social media
 
-- **Email:** [thewonkyfarm@gmail.com](mailto:thewonkyfarm@gmail.com)
+- **Email:** [wonkyfarmlife@gmail.com](mailto:wonkyfarmlife@gmail.com)
 - **Facebook:** https://www.facebook.com/share/1MpRZHMeU7/
 - **Instagram:** https://www.instagram.com/thewonkyfarmcic?lqvp=amQ2Z3h2OGExcTFs
 - **TikTok:** Not included at present.
